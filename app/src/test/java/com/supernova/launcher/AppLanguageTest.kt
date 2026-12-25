@@ -36,6 +36,7 @@ class AppLanguageTest {
         assertEquals(8, AppLanguage.indexOf("el-GR"))
         assertEquals(10, AppLanguage.indexOf("ja-JP"))
         assertEquals(11, AppLanguage.indexOf("zh-cn"))
+        assertEquals(12, AppLanguage.indexOf("zh-TW"))
         assertEquals(0, AppLanguage.indexOf("de-AT"))
     }
 
